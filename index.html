@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Mr. Eddy RPS</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- HEADER -->
+      <header class="header">
+        <div class="title">
+          <img
+            src="assets/images/mr_eddy_idle.png"
+            alt="Mr. Eddy Logo"
+            class="logo-glow"
+          />
+          <div>
+            <h1>Mr. Eddy RPS</h1>
+            <p class="subtitle">Rock • Paper • Scissors Edition</p>
+          </div>
+        </div>
+        <div class="avatars">
+          <div class="avatar you">
+            <img src="assets/images/player.png" alt="You" class="avatar-img" />
+            <span>You</span>
+            <span id="player-score" class="score">0</span>
+          </div>
+          <div class="vs">VS</div>
+          <div class="avatar eddy">
+            <img
+              id="mr-eddy-img"
+              src="assets/images/mr_eddy_idle.png"
+              alt="Mr. Eddy"
+              class="avatar-img"
+            />
+            <span>Mr. Eddy</span>
+            <span id="computer-score" class="score">0</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- MAIN -->
+      <main class="main">
+        <div id="status" class="status">Mr. Eddy is ready!</div>
+
+        <!-- Controls -->
+        <div class="controls">
+          <button id="start-btn" class="btn primary">Start Game</button>
+          <button id="reset-btn" class="btn danger">Reset Score</button>
+        </div>
+
+        <!-- Countdown -->
+        <div id="countdown" class="countdown hidden">
+          <img id="timer-img" src="assets/images/timer_5.png" alt="Timer" />
+          <div class="timer-text">Get ready in <span id="timer">5</span>…</div>
+        </div>
+
+        <!-- Choices -->
+        <div id="choice-form" class="choices hidden">
+          <button data-choice="rock" class="choice">
+            <img src="assets/images/rock.png" alt="Rock" /><span>Rock</span>
+          </button>
+          <button data-choice="paper" class="choice">
+            <img src="assets/images/paper.png" alt="Paper" /><span>Paper</span>
+          </button>
+          <button data-choice="scissors" class="choice">
+            <img src="assets/images/scissors.png" alt="Scissors" /><span
+              >Scissors</span
+            >
+          </button>
+        </div>
+
+        <!-- Result -->
+        <div id="result-box" class="result-box hidden">
+          <h2 id="result-title" class="result-title"></h2>
+          <div class="result-cards">
+            <div class="card" id="player-card">
+              <div class="label">You picked</div>
+              <img id="player-pick" src="" alt="You" />
+              <div id="player-pick-text" class="value"></div>
+            </div>
+            <div class="card" id="computer-card">
+              <div class="label">Mr. Eddy picked</div>
+              <img id="computer-pick" src="" alt="Mr. Eddy" />
+              <div id="computer-pick-text" class="value"></div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
